@@ -1,0 +1,29 @@
+navigating platform urbanism: https://www.sciencedirect.com/science/article/pii/S0040162517318528
+urban spaces are being shaped by digital platforms. three main trends: citizens participate and contribute to the network, the network mediates how people experience and navigate through the city, and the network controls interaction between citizens, governments, and corporations.
+using waze (similarity to google maps) results in difficulties with traffic management, but differs from my example. exchanging data results in drivers deviating from the typical path which creates issues in the area surrounding the detour.
+
+urban road congestion http://epa.niif.hu/02500/02541/00037/pdf/EPA02541_hungeobull_2018_1_061-074.pdf
+use of google maps as a tool to measure congestion, not related to causing congestion
+
+when apps rule the road https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8847586
+exploration of problems caused during navigation, particularly traffic appearing due to algorithms failing to take into account all relevant road conditions and additional factors
+
+navigation services amplify concentration of traffic and emissions in our cities https://arxiv.org/pdf/2407.20004
+simulated traffic suggests that algorithmic navigation concentrates cars onto a few roads and can cause chaos
+
+blog.google/products/maps/20-years-google-maps-20-features 2 billion monthly users
+
+https://data.ca.gov/dataset/annual-average-daily-traffic daily traffic along highways
+
+ 
+“Annual Average Daily Traffic - California Open Data,” n.d. https://data.ca.gov/dataset/annual-average-daily-traffic. 
+
+Benmessaoud, Youssef, Loubna Cherrat, and Mostafa Ezziyyani. "Real-time self-adaptive traffic management system for optimal vehicular navigation in modern cities." Computers 12, no. 4 (2023): 80.
+
+Braess, Dietrich, Anna Nagurney, and Tina Wakolbinger. “On a Paradox of Traffic Planning.” Transportation Science 39, no. 4 (November 1, 2005): 446–50. https://doi.org/10.1287/trsc.1050.0127.
+
+Cornacchia, Giuliano, Mirco Nanni, Dino Pedreschi, and Luca Pappalardo. “Navigation Services Amplify Concentration of Traffic and Emissions in Our Cities.” arXiv.org, July 29, 2024. https://arxiv.org/abs/2407.20004. 
+
+Daniel, Miriam. “20 Things You Didn’t Know You Could Do With Google Maps.” Google, February 6, 2025. https://blog.google/products/maps/20-years-google-maps-20-features.
+
+Van der Graaf, Shenja, and Pieter Ballon. "Navigating platform urbanism." Technological Forecasting and social change 142 (2019): 364-372.
